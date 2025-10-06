@@ -1,0 +1,31 @@
+.header {
+  background-color: #e6fff3;
+  padding: 20px;
+}
+
+.nav {
+  display: flex;
+  gap: 15px;
+}
+
+.link {
+  color: blue;
+  text-decoration: none;
+}
+
+
+.footer {
+  background-color: #f8e2fd;
+  padding: 20px;
+  text-align: center;
+}
+
+.main {
+  display: flex;
+  flex-direction: column;   
+  justify-content: center;  
+  align-items: center;      
+  min-height: 60vh;        
+  text-align: center;       
+  padding: 20px;
+}
